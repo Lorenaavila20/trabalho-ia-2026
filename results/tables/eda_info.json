@@ -1,0 +1,31 @@
+{
+  "n_amostras": 768,
+  "n_atributos": 8,
+  "duplicatas": 0,
+  "alvo_contagem": {
+    "0": 500,
+    "1": 268
+  },
+  "alvo_proporcao": {
+    "0": 0.651,
+    "1": 0.349
+  },
+  "zeros_por_coluna": {
+    "Glucose": 5,
+    "BloodPressure": 35,
+    "SkinThickness": 227,
+    "Insulin": 374,
+    "BMI": 11
+  },
+  "pct_ausente_apos_regra": {
+    "Pregnancies": 0.0,
+    "Glucose": 0.65,
+    "BloodPressure": 4.56,
+    "SkinThickness": 29.56,
+    "Insulin": 48.7,
+    "BMI": 1.43,
+    "DiabetesPedigreeFunction": 0.0,
+    "Age": 0.0,
+    "Outcome": 0.0
+  }
+}
