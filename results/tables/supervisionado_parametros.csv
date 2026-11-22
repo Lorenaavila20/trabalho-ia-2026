@@ -1,0 +1,8 @@
+modelo,escalonamento,melhores_parametros,f1_macro_cv_busca
+Árvore de Decisão,False,"{""criterion"": ""entropy"", ""max_depth"": 7, ""min_samples_leaf"": 20}",0.702
+KNN,True,"{""n_neighbors"": 15, ""weights"": ""uniform""}",0.7314
+SVM,True,"{""C"": 1, ""kernel"": ""linear""}",0.75
+Random Forest,False,"{""max_depth"": 5, ""min_samples_leaf"": 1, ""n_estimators"": 300}",0.7471
+AdaBoost,False,"{""learning_rate"": 1.0, ""n_estimators"": 200}",0.7375
+KNN (sem escala),False,"{""n_neighbors"": 21, ""weights"": ""distance""}",0.7171
+SVM (sem escala),False,"{""C"": 1, ""kernel"": ""linear""}",0.7474

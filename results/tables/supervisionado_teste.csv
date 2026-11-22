@@ -1,0 +1,8 @@
+modelo,ablacao,accuracy,precision_macro,recall_macro,f1_macro,roc_auc
+Árvore de Decisão,False,0.7403,0.7144,0.7106,0.7123,0.8227
+KNN,False,0.7403,0.715,0.6978,0.7038,0.8068
+SVM,False,0.7013,0.6682,0.6507,0.6558,0.8133
+Random Forest,False,0.7208,0.6923,0.67,0.6765,0.8041
+AdaBoost,False,0.7597,0.7376,0.7213,0.7275,0.8179
+KNN (sem escala),True,0.6818,0.6458,0.6357,0.6391,0.7485
+SVM (sem escala),True,0.7273,0.7091,0.658,0.6659,0.7898

@@ -1,0 +1,40 @@
+|--- Glucose <= 154.50
+|   |--- BMI <= 26.75
+|   |   |--- Pregnancies <= 2.50
+|   |   |   |--- class: 0
+|   |   |--- Pregnancies >  2.50
+|   |   |   |--- Pregnancies <= 5.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- Pregnancies >  5.50
+|   |   |   |   |--- class: 0
+|   |--- BMI >  26.75
+|   |   |--- Glucose <= 99.50
+|   |   |   |--- Age <= 22.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- Age >  22.50
+|   |   |   |   |--- Glucose <= 83.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Glucose >  83.50
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |--- Glucose >  99.50
+|   |   |   |--- Age <= 28.50
+|   |   |   |   |--- Glucose <= 127.50
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- Glucose >  127.50
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- Age >  28.50
+|   |   |   |   |--- DiabetesPedigreeFunction <= 0.20
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- DiabetesPedigreeFunction >  0.20
+|   |   |   |   |   |--- truncated branch of depth 3
+|--- Glucose >  154.50
+|   |--- Pregnancies <= 6.50
+|   |   |--- Glucose <= 166.50
+|   |   |   |--- class: 1
+|   |   |--- Glucose >  166.50
+|   |   |   |--- DiabetesPedigreeFunction <= 0.58
+|   |   |   |   |--- class: 1
+|   |   |   |--- DiabetesPedigreeFunction >  0.58
+|   |   |   |   |--- class: 1
+|   |--- Pregnancies >  6.50
+|   |   |--- class: 1
