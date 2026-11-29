@@ -1,0 +1,13 @@
+instancia,comparacao,p_wilcoxon
+rand50_p0.20,AG vs PSO,1.0
+rand50_p0.20,AG vs CLONALG,1.0
+rand50_p0.20,PSO vs CLONALG,1.0
+rand100_p0.10,AG vs PSO,1.0
+rand100_p0.10,AG vs CLONALG,0.7055
+rand100_p0.10,PSO vs CLONALG,0.7055
+rand100_p0.30,AG vs PSO,0.6547
+rand100_p0.30,AG vs CLONALG,1.0
+rand100_p0.30,PSO vs CLONALG,0.7389
+queen8x8,AG vs PSO,0.5637
+queen8x8,AG vs CLONALG,0.6547
+queen8x8,PSO vs CLONALG,1.0

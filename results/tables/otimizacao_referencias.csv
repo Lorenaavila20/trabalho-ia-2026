@@ -1,0 +1,5 @@
+instancia,n_vertices,n_arestas,grau_max,DSATUR,guloso_aleatorio_media(100),guloso_aleatorio_melhor(100),cromatico_conhecido
+rand50_p0.20,50,223,15,5,6.71,6,
+rand100_p0.10,100,463,15,5,6.9,6,
+rand100_p0.30,100,1537,45,12,14.4,13,
+queen8x8,64,728,27,12,12.55,11,9
